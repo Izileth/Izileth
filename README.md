@@ -286,8 +286,5 @@ Backend • Front-end • Cibersegurança • Sistemas
 </div>
 
 
-"Edição rápida para salvamento "
-
-
 
 
