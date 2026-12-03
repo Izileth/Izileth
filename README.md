@@ -107,6 +107,18 @@ foco:
 
 </div>
 
+
+---
+## `> arquitetura_e_decisões >>`
+
+- Separação de responsabilidades
+- Arquitetura em camadas
+- Princípios SOLID
+- Design Patterns
+- Modelagem de domínio
+- Segurança por design
+- Trade-offs arquiteturais
+- 
 ---
 
 ## `> projetos_em_destaque >>`
