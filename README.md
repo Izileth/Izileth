@@ -245,6 +245,21 @@ lendo:
 
 ---
 
+## `> engenharia_em_prática >>`
+
+### Estudos de Engenharia
+
+| Área | Exploração |
+|---|---|
+| Backend | Arquitetura de APIs e serviços |
+| Banco de Dados | Modelagem, integridade e transações |
+| Sistemas | Memória, processos e concorrência |
+| Segurança | Autenticação, autorização e proteção de APIs |
+| Infraestrutura | Linux, Docker e ambientes de execução |
+---
+
+---
+
 ## `> atividade_no_github >>`
 
 <div align="center">
