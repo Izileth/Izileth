@@ -118,7 +118,7 @@ foco:
 - Modelagem de domínio
 - Segurança por design
 - Trade-offs arquiteturais
-- 
+
 ---
 
 ## `> projetos_em_destaque >>`
